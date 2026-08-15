@@ -1,0 +1,6 @@
+{
+  "name": "Mi Motocar",
+  "description": "Aplicación de transporte en mototaxi con perfiles para pasajero y conductor, mapas GPS, pagos QR/efectivo, tarifas personalizadas y soporte multilingüe.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
